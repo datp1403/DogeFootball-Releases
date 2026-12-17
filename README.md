@@ -13,35 +13,19 @@
 </p>
 
 <p>
-  <a href="https://github.com/datp1403/DogeFootball-Releases/releases">
-    <img src="https://img.shields.io/badge/Platform-Android%20TV-16A34A?style=for-the-badge&logo=android&logoColor=white" alt="Android TV" />
-  </a>
-  <a href="#compatibility">
-    <img src="https://img.shields.io/badge/Android-6.0%2B%20(API%2023)-0D1117?style=for-the-badge&logo=android&logoColor=22C55E" alt="Android 6.0+" />
-  </a>
-  <a href="#download-dogefootball">
-    <img src="https://img.shields.io/badge/ABI-ARM32%20%2F%20armeabi--v7a-15803D?style=for-the-badge" alt="ARM32 / armeabi-v7a" />
-  </a>
-  <a href="https://github.com/datp1403/DogeFootball-Releases/releases/tag/v1.0">
-    <img src="https://img.shields.io/badge/Release-v1.0-16A34A?style=for-the-badge" alt="Release v1.0" />
-  </a>
-  <a href="https://github.com/datp1403/DogeFootball-Releases/releases">
-    <img src="https://img.shields.io/github/v/release/datp1403/DogeFootball-Releases?style=for-the-badge&label=GitHub%20Releases&color=22C55E" alt="GitHub Releases" />
-  </a>
+  <a href="https://github.com/datp1403/DogeFootball-Releases/releases"><img src="https://img.shields.io/badge/Platform-Android%20TV-16A34A?style=for-the-badge&logo=android&logoColor=white" alt="Android TV" /></a>
+  <a href="#compatibility"><img src="https://img.shields.io/badge/Android-6.0%2B%20(API%2023)-1F2937?style=for-the-badge&logo=android&logoColor=22C55E" alt="Android 6.0+" /></a>
+  <a href="#download-dogefootball"><img src="https://img.shields.io/badge/ABI-ARM32%20%2F%20armeabi--v7a-15803D?style=for-the-badge" alt="ARM32 / armeabi-v7a" /></a>
+  <a href="https://github.com/datp1403/DogeFootball-Releases/releases/tag/v1.0"><img src="https://img.shields.io/badge/Release-v1.0-16A34A?style=for-the-badge" alt="Release v1.0" /></a>
+  <a href="https://github.com/datp1403/DogeFootball-Releases/releases"><img src="https://img.shields.io/github/v/release/datp1403/DogeFootball-Releases?style=for-the-badge&label=GitHub%20Releases&color=22C55E" alt="GitHub Releases" /></a>
 </p>
 
 <p>
-  <a href="https://github.com/datp1403/DogeFootball-Releases/releases/download/v1.0/DogeFootball-v1.0-arm32-release.apk">
-    <img src="https://img.shields.io/badge/%E2%AC%87%20DOWNLOAD%20APK-v1.0%20(ARM32)-22C55E?style=for-the-badge" alt="Download DogeFootball APK" />
-  </a>
+  <a href="https://github.com/datp1403/DogeFootball-Releases/releases/download/v1.0/DogeFootball-v1.0-arm32-release.apk"><img src="https://img.shields.io/badge/%E2%AC%87%20DOWNLOAD%20APK-v1.0%20(ARM32)-22C55E?style=for-the-badge" alt="Download DogeFootball APK" /></a>
   &nbsp;
-  <a href="#installation-guide">
-    <img src="https://img.shields.io/badge/%F0%9F%93%96%20INSTALL%20GUIDE-Android%20TV-1F2937?style=for-the-badge" alt="Installation Guide" />
-  </a>
+  <a href="#installation-guide"><img src="https://img.shields.io/badge/%F0%9F%93%96%20INSTALL%20GUIDE-Android%20TV-1F2937?style=for-the-badge" alt="Installation Guide" /></a>
   &nbsp;
-  <a href="#screenshots-gallery">
-    <img src="https://img.shields.io/badge/%F0%9F%96%BC%20SCREENSHOTS-7%20Views-1F2937?style=for-the-badge" alt="Screenshots Gallery" />
-  </a>
+  <a href="#screenshots-gallery"><img src="https://img.shields.io/badge/%F0%9F%96%BC%20SCREENSHOTS-7%20Views-1F2937?style=for-the-badge" alt="Screenshots Gallery" /></a>
 </p>
 
 <br />
@@ -160,13 +144,9 @@ All screenshots below are captured directly from the running DogeFootball Androi
 
 ### Latest Release: `v1.0`
 
-<a href="https://github.com/datp1403/DogeFootball-Releases/releases/download/v1.0/DogeFootball-v1.0-arm32-release.apk">
-  <img src="https://img.shields.io/badge/DOWNLOAD%20DOGEFOOTBALL-v1.0%20ARM32%20APK%20(7.51%20MiB)-16A34A?style=for-the-badge" alt="Download APK" />
-</a>
+<a href="https://github.com/datp1403/DogeFootball-Releases/releases/download/v1.0/DogeFootball-v1.0-arm32-release.apk"><img src="https://img.shields.io/badge/DOWNLOAD%20DOGEFOOTBALL-v1.0%20ARM32%20APK%20(7.51%20MiB)-16A34A?style=for-the-badge" alt="Download APK" /></a>
 &nbsp;&nbsp;
-<a href="https://github.com/datp1403/DogeFootball-Releases/releases">
-  <img src="https://img.shields.io/badge/ALL%20RELEASES-GitHub%20Releases-0D1117?style=for-the-badge" alt="View All Releases" />
-</a>
+<a href="https://github.com/datp1403/DogeFootball-Releases/releases"><img src="https://img.shields.io/badge/ALL%20RELEASES-GitHub%20Releases-1F2937?style=for-the-badge" alt="View All Releases" /></a>
 
 </div>
 
