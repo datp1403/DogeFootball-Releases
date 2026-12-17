@@ -4,6 +4,15 @@ All user-facing release notes for **DogeFootball (Android TV)** are documented h
 
 ---
 
+## [`v1.1`](https://github.com/datp1403/DogeFootball-Releases/releases/tag/v1.1) - 2026-12-17
+
+Android TV ARM32, versionCode 26.
+
+- Hold Left or Right on the top bar to move between controls. Focus stops at Home or Settings, even when Refresh is hidden. Press Down to enter the page.
+- Home rotates through up to eight recommendations every 6.5 seconds. Today and tomorrow in Vietnam take priority. Later dates fill empty slots. Returning to Home resumes at the current slot.
+- Ga Vang 24h can show LIVE from 20 minutes before kickoff. Postponed and finished matches stay excluded. The label does not guarantee stream availability. ICU continues to use its own feed status.
+- League name matching now handles more variations for artwork and ranking.
+
 ## [`v1.0`](https://github.com/datp1403/DogeFootball-Releases/releases/tag/v1.0) — 2026-12-17
 
 Official release of **DogeFootball 1.0 (`versionCode 25`)** for Android TV (`ARM32 / armeabi-v7a`, Android `6.0+`).

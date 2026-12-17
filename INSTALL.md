@@ -15,11 +15,11 @@ This guide walks you through installing **DogeFootball** (`vn.dogefootball.tv`) 
 
 ## Method 1: Install via USB Flash Drive (Easiest)
 
-1. On your computer, download **`DogeFootball-v1.0-arm32-release.apk`** from [GitHub Releases](https://github.com/datp1403/DogeFootball-Releases/releases).
+1. On your computer, download **`DogeFootball-v1.1-arm32-release.apk`** from [GitHub Releases](https://github.com/datp1403/DogeFootball-Releases/releases).
 2. *(Optional but recommended)* Verify the file's SHA-256 checksum matches [`checksums/SHA256SUMS.txt`](checksums/SHA256SUMS.txt):
    ```powershell
    # Windows PowerShell
-   Get-FileHash .\DogeFootball-v1.0-arm32-release.apk -Algorithm SHA256
+   Get-FileHash .\DogeFootball-v1.1-arm32-release.apk -Algorithm SHA256
    ```
    ```bash
    # macOS / Linux
@@ -49,7 +49,7 @@ If **Developer Options → USB / Network Debugging** is enabled on your TV:
 
 ```bash
 adb connect <TV_IP_ADDRESS>:5555
-adb install -r DogeFootball-v1.0-arm32-release.apk
+adb install -r DogeFootball-v1.1-arm32-release.apk
 ```
 
 ---
@@ -59,7 +59,7 @@ adb install -r DogeFootball-v1.0-arm32-release.apk
 If you ever want to confirm an update matches the official signing key:
 
 ```bash
-apksigner verify --print-certs DogeFootball-v1.0-arm32-release.apk
+apksigner verify --print-certs DogeFootball-v1.1-arm32-release.apk
 ```
 
 Expected certificate SHA-256 digest:
