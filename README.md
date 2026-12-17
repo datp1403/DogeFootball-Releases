@@ -160,8 +160,8 @@ All screenshots below are captured directly from the running DogeFootball Androi
 | **Architecture** | `ARM32 / armeabi-v7a` |
 | **Distribution** | APK (`DogeFootball-v1.0-arm32-release.apk`) |
 | **Version** | `1.0` (`versionCode 25`) |
-| **File Size** | `7,871,673 bytes` (`~7.51 MiB`) |
-| **SHA-256** | [`df4428fd23a90e660e2cb983be0e55c1fe6aeb72de2b5032c71c1213e6961233`](checksums/SHA256SUMS.txt) |
+| **File Size** | `7,871,674 bytes` (`~7.51 MiB`) |
+| **SHA-256** | [`24c2b71e5a910598fa6a9627105f65a6d81aa9954ca89d94a70f9f894b396c9f`](checksums/SHA256SUMS.txt) |
 | **Signing Certificate (SHA-256)** | `630b8865a1b01a216675fea14bab9d3fe13d7a264b4a13832c1bc53bad0e0b29` |
 
 > [!TIP]
