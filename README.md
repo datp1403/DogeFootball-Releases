@@ -31,7 +31,7 @@
 
 ## Overview
 
-**DogeFootball** is a lightweight, 100% native Android TV application designed around living-room **D-pad remote control** navigation, crisp **1080p** leanback visuals, and reliable **Media3 ExoPlayer** video playback. Engineered to run smoothly even on constrained **Android 6.0 (API 23)** ARM32 televisions with 1â€“1.5 GB RAM, it removes heavy WebView overhead in favor of a fast native UI.
+**DogeFootball** is a lightweight, 100% native Android TV application designed around living-room **D-pad remote control** navigation, crisp **1080p** leanback visuals, and reliable **Media3 ExoPlayer** video playback. Engineered to run smoothly even on constrained **Android 6.0 (API 23)** ARM32 televisions with 1–1.5 GB RAM, it removes heavy WebView overhead in favor of a fast native UI.
 
 > [!NOTE]
 > **Release Status:** **`v1.1`** is the official Android TV ARM32 release. Unit tests passed on all three build variants. Physical **Sony Bravia ARM32** TV validation is still pending and feedback is welcome via [Issues](https://github.com/datp1403/DogeFootball-Releases/issues).
@@ -40,7 +40,7 @@
 
 ## Screenshots Gallery
 
-All screenshots below are captured directly from the running DogeFootball Android TV build (1920Ã—1080 leanback UI, zero mockups).
+All screenshots below are captured directly from the running DogeFootball Android TV build (1920×1080 leanback UI, zero mockups).
 
 <div align="center">
 
@@ -122,7 +122,7 @@ All screenshots below are captured directly from the running DogeFootball Androi
   <tr>
     <td colspan="2" valign="top">
       <h4>&#x1F4E1; Multiple Data Sources</h4>
-      <p>Choose right inside <strong>Settings</strong> between <strong>DogeFootball Native (gavangtv.icu)</strong>, <strong>Native GÃ  VÃ ng 24h</strong>, <strong>Custom HTTPS JSON Feed</strong>, or offline <strong>Demo Mode</strong>.</p>
+      <p>Choose right inside <strong>Settings</strong> between <strong>DogeFootball Native (gavangtv.icu)</strong>, <strong>Native Gà Vàng 24h</strong>, <strong>Custom HTTPS JSON Feed</strong>, or offline <strong>Demo Mode</strong>.</p>
     </td>
   </tr>
 </table>
@@ -164,12 +164,12 @@ All screenshots below are captured directly from the running DogeFootball Androi
 
 Installing DogeFootball on an Android TV takes only a couple of minutes:
 
-1. **Download the ARM32 APK** â€” Grab [`DogeFootball-v1.1-arm32-release.apk`](https://github.com/datp1403/DogeFootball-Releases/releases/download/v1.1/DogeFootball-v1.1-arm32-release.apk) from [GitHub Releases](https://github.com/datp1403/DogeFootball-Releases/releases) on your computer, phone, or TV browser.
-2. **Transfer the APK to your Android TV** (if downloaded on PC/phone) â€” Copy it onto a FAT32/exFAT USB flash drive, or send it wirelessly using an app such as *Send Files to TV*.
-3. **Open the APK file** â€” Use any file manager on your TV (e.g., *FX File Explorer*, *X-plore*, or your TV's built-in file manager) and select the `.apk` file.
-4. **Allow installing from this source** â€” If Android TV prompts you, grant permission **only for that file manager / installer** to install unknown apps. *(Android 6.0 uses a toggle under **Settings â†’ Security & restrictions**; turn it back off after installing if desired.)*
-5. **Confirm Installation** â€” Press **Install** with your remote and wait a few seconds.
-6. **Open DogeFootball** â€” Launch **DogeFootball** from your TV app row or **Apps** drawer.
+1. **Download the ARM32 APK** — Grab [`DogeFootball-v1.1-arm32-release.apk`](https://github.com/datp1403/DogeFootball-Releases/releases/download/v1.1/DogeFootball-v1.1-arm32-release.apk) from [GitHub Releases](https://github.com/datp1403/DogeFootball-Releases/releases) on your computer, phone, or TV browser.
+2. **Transfer the APK to your Android TV** (if downloaded on PC/phone) — Copy it onto a FAT32/exFAT USB flash drive, or send it wirelessly using an app such as *Send Files to TV*.
+3. **Open the APK file** — Use any file manager on your TV (e.g., *FX File Explorer*, *X-plore*, or your TV's built-in file manager) and select the `.apk` file.
+4. **Allow installing from this source** — If Android TV prompts you, grant permission **only for that file manager / installer** to install unknown apps. *(Android 6.0 uses a toggle under **Settings → Security & restrictions**; turn it back off after installing if desired.)*
+5. **Confirm Installation** — Press **Install** with your remote and wait a few seconds.
+6. **Open DogeFootball** — Launch **DogeFootball** from your TV app row or **Apps** drawer.
 
 For USB, ADB sideload, and SHA-256 verification steps, see the full [**INSTALL.md**](INSTALL.md).
 
@@ -178,7 +178,7 @@ For USB, ADB sideload, and SHA-256 verification steps, see the full [**INSTALL.m
 
 - **Cannot install APK ("App not installed"):** Make sure the APK download finished cleanly by checking its SHA-256 against [`checksums/SHA256SUMS.txt`](checksums/SHA256SUMS.txt), and verify your TV runs Android 6.0 (API 23) or higher.
 - **Wrong CPU architecture (`ABI` mismatch):** This release targets `armeabi-v7a` (ARM32) and pure-Java/Kotlin TV devices. Devices that strictly reject 32-bit binaries on an `arm64`-only OS or pure `x86` systems without ARM translation may refuse installation.
-- **Insufficient storage space:** Android TVs with 4â€“8 GB storage need extra free headroom during package extraction. Free at least **100â€“200 MB** in **Settings â†’ Device Preferences â†’ Storage**, then retry.
+- **Insufficient storage space:** Android TVs with 4–8 GB storage need extra free headroom during package extraction. Free at least **100–200 MB** in **Settings → Device Preferences → Storage**, then retry.
 - **Signature / update conflict:** If a differently signed test build or older unofficial build of `vn.dogefootball.tv` is already installed, Android will block an in-place update. Uninstall the previous build first, then install this signed release APK.
 - **App will not open or fails to load schedules:** Check your TV's Wi-Fi / Ethernet connection and system clock (incorrect year/date causes HTTPS certificate checks to fail). You can also switch between data sources or test offline **Demo Mode** inside **Settings**.
 
@@ -227,7 +227,7 @@ Read full details in [**CHANGELOG.md**](CHANGELOG.md).
 <details>
 <summary><strong>1. Does DogeFootball run on Android TV?</strong></summary>
 
-Yes. DogeFootball is designed specifically for **Android TV** (1920Ã—1080 landscape layout, TV banner icon, leanback launcher support, and full D-pad remote control navigation).
+Yes. DogeFootball is designed specifically for **Android TV** (1920×1080 landscape layout, TV banner icon, leanback launcher support, and full D-pad remote control navigation).
 
 </details>
 
@@ -255,14 +255,14 @@ Common causes are: (1) unknown-app install permission was not granted to your fi
 <details>
 <summary><strong>5. Why do some match streams fail to play or show unavailable?</strong></summary>
 
-Live match feeds and stream URLs come from third-party sports providers configured in **Settings**. Matches that haven't started yet, geo-restricted links, or temporarily offline upstream servers can cause a stream to fail â€” try switching another stream source or data provider in **Settings**.
+Live match feeds and stream URLs come from third-party sports providers configured in **Settings**. Matches that haven't started yet, geo-restricted links, or temporarily offline upstream servers can cause a stream to fail — try switching another stream source or data provider in **Settings**.
 
 </details>
 
 <details>
 <summary><strong>6. Why can video stutter on some TVs?</strong></summary>
 
-Older ARM32 TVs have hardware decoders with stricter resolution/frame-rate limits (for example max 1080p30 or 720p60). Open **Settings â†’ Preferred Quality** and choose **Auto (up to 720p)** for smoother playback.
+Older ARM32 TVs have hardware decoders with stricter resolution/frame-rate limits (for example max 1080p30 or 720p60). Open **Settings → Preferred Quality** and choose **Auto (up to 720p)** for smoother playback.
 
 </details>
 
@@ -277,7 +277,7 @@ Check the [**GitHub Releases**](https://github.com/datp1403/DogeFootball-Release
 
 <div align="center">
 
-**DogeFootball** Â· Android TV Application Â· Release Repository
+**DogeFootball** · Android TV Application · Release Repository
 
 <a href="https://github.com/datp1403/DogeFootball-Releases/releases">Releases</a>
 &nbsp;&middot;&nbsp;
