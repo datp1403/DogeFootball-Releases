@@ -72,7 +72,7 @@ All screenshots below are captured directly from the running DogeFootball Androi
   <tr>
     <td width="50%" align="center">
       <p><strong>League Artwork Collection</strong><br /><sub>Browse tournaments with custom dark-theme cards</sub></p>
-      <img src="assets/screenshots/04-leagues-v1.jpg" alt="DogeFootball Leagues Grid" width="100%" />
+      <img src="assets/screenshots/04-leagues-v2.jpg" alt="DogeFootball Leagues Grid" width="100%" />
     </td>
     <td width="50%" align="center">
       <p><strong>Match Details</strong><br /><sub>Team badges, kickoff clock, stream selector &amp; related fixtures</sub></p>
