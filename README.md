@@ -44,7 +44,7 @@ All screenshots below are captured directly from the running DogeFootball Androi
 
 <div align="center">
 
-<p><strong>Home â€” Hero Match Carousel &amp; Curated Match Rows</strong></p>
+<p><strong>Home And Hero Match Carousel &amp; Curated Match Rows</strong></p>
 <img src="assets/screenshots/01-home.jpg" alt="DogeFootball Home Screen" width="100%" />
 
 <br /><br />
