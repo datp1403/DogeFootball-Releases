@@ -4,6 +4,16 @@ All user-facing release notes for **DogeFootball (Android TV)** are documented h
 
 ---
 
+## [`v1.0`](https://github.com/datp1403/DogeFootball-Releases/releases/tag/v1.0) — 2026-12-17
+
+Official release of **DogeFootball 1.0 (`versionCode 25`)** for Android TV (`ARM32 / armeabi-v7a`, Android `6.0+`).
+
+### Release Summary
+- Promotes the `v1.0-rc.1` candidate build to official public release (`DogeFootball-v1.0-arm32-release.apk`, SHA-256 `df4428fd23a90e660e2cb983be0e55c1fe6aeb72de2b5032c71c1213e6961233`).
+- Includes all native Android TV experience upgrades, Media3 ExoPlayer controls, tournament cards, D-pad/Back navigation polish, and API 23/36 verification listed below.
+
+---
+
 ## [`v1.0-rc.1`](https://github.com/datp1403/DogeFootball-Releases/releases/tag/v1.0-rc.1) — 2026-12-17 *(Pre-release)*
 
 ### Highlights

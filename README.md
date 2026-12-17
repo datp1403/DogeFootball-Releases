@@ -22,17 +22,17 @@
   <a href="#download-dogefootball">
     <img src="https://img.shields.io/badge/ABI-ARM32%20%2F%20armeabi--v7a-15803D?style=for-the-badge" alt="ARM32 / armeabi-v7a" />
   </a>
-  <a href="https://github.com/datp1403/DogeFootball-Releases/releases/tag/v1.0-rc.1">
-    <img src="https://img.shields.io/badge/Release-v1.0--rc.1%20(Pre--release)-F59E0B?style=for-the-badge" alt="v1.0-rc.1 Pre-release" />
+  <a href="https://github.com/datp1403/DogeFootball-Releases/releases/tag/v1.0">
+    <img src="https://img.shields.io/badge/Release-v1.0-16A34A?style=for-the-badge" alt="Release v1.0" />
   </a>
   <a href="https://github.com/datp1403/DogeFootball-Releases/releases">
-    <img src="https://img.shields.io/github/v/release/datp1403/DogeFootball-Releases?include_prereleases&style=for-the-badge&label=GitHub%20Releases&color=22C55E" alt="GitHub Releases" />
+    <img src="https://img.shields.io/github/v/release/datp1403/DogeFootball-Releases?style=for-the-badge&label=GitHub%20Releases&color=22C55E" alt="GitHub Releases" />
   </a>
 </p>
 
 <p>
-  <a href="https://github.com/datp1403/DogeFootball-Releases/releases/download/v1.0-rc.1/DogeFootball-v1.0-rc.1-arm32-release.apk">
-    <img src="https://img.shields.io/badge/%E2%AC%87%20DOWNLOAD%20APK-v1.0--rc.1%20(ARM32)-22C55E?style=for-the-badge" alt="Download DogeFootball APK" />
+  <a href="https://github.com/datp1403/DogeFootball-Releases/releases/download/v1.0/DogeFootball-v1.0-arm32-release.apk">
+    <img src="https://img.shields.io/badge/%E2%AC%87%20DOWNLOAD%20APK-v1.0%20(ARM32)-22C55E?style=for-the-badge" alt="Download DogeFootball APK" />
   </a>
   &nbsp;
   <a href="#installation-guide">
@@ -59,7 +59,7 @@
 **DogeFootball** is a lightweight, 100% native Android TV application designed around living-room **D-pad remote control** navigation, crisp **1080p** leanback visuals, and reliable **Media3 ExoPlayer** video playback. Engineered to run smoothly even on constrained **Android 6.0 (API 23)** ARM32 televisions with 1–1.5 GB RAM, it removes heavy WebView overhead in favor of a fast native UI.
 
 > [!NOTE]
-> **Release Status:** `v1.0-rc.1` is distributed as a **GitHub Pre-release**. Automated regression suites and video benchmarks have passed on Android Emulator API 23 and API 36, while physical **Sony Bravia ARM32** TV validation is currently pending.
+> **Release Status:** **`v1.0`** is the official Android TV ARM32 release. Automated regression suites and playback benchmarks have passed on Android Emulator API 23 and API 36; physical **Sony Bravia ARM32** TV validation is still pending and feedback is welcome via [Issues](https://github.com/datp1403/DogeFootball-Releases/issues).
 
 ---
 
@@ -158,10 +158,10 @@ All screenshots below are captured directly from the running DogeFootball Androi
 
 <div align="center">
 
-### Latest Pre-release: `v1.0-rc.1`
+### Latest Release: `v1.0`
 
-<a href="https://github.com/datp1403/DogeFootball-Releases/releases/download/v1.0-rc.1/DogeFootball-v1.0-rc.1-arm32-release.apk">
-  <img src="https://img.shields.io/badge/DOWNLOAD%20DOGEFOOTBALL-v1.0--rc.1%20ARM32%20APK%20(7.51%20MiB)-16A34A?style=for-the-badge" alt="Download APK" />
+<a href="https://github.com/datp1403/DogeFootball-Releases/releases/download/v1.0/DogeFootball-v1.0-arm32-release.apk">
+  <img src="https://img.shields.io/badge/DOWNLOAD%20DOGEFOOTBALL-v1.0%20ARM32%20APK%20(7.51%20MiB)-16A34A?style=for-the-badge" alt="Download APK" />
 </a>
 &nbsp;&nbsp;
 <a href="https://github.com/datp1403/DogeFootball-Releases/releases">
@@ -178,8 +178,8 @@ All screenshots below are captured directly from the running DogeFootball Androi
 | **Platform** | Android TV |
 | **Minimum Android** | `6.0 / API 23` |
 | **Architecture** | `ARM32 / armeabi-v7a` |
-| **Distribution** | APK (`DogeFootball-v1.0-rc.1-arm32-release.apk`) |
-| **Version** | `1.0` (`versionCode 25`) — **Pre-release** |
+| **Distribution** | APK (`DogeFootball-v1.0-arm32-release.apk`) |
+| **Version** | `1.0` (`versionCode 25`) |
 | **File Size** | `7,871,673 bytes` (`~7.51 MiB`) |
 | **SHA-256** | [`df4428fd23a90e660e2cb983be0e55c1fe6aeb72de2b5032c71c1213e6961233`](checksums/SHA256SUMS.txt) |
 | **Signing Certificate (SHA-256)** | `630b8865a1b01a216675fea14bab9d3fe13d7a264b4a13832c1bc53bad0e0b29` |
@@ -193,7 +193,7 @@ All screenshots below are captured directly from the running DogeFootball Androi
 
 Installing DogeFootball on an Android TV takes only a couple of minutes:
 
-1. **Download the ARM32 APK** — Grab [`DogeFootball-v1.0-rc.1-arm32-release.apk`](https://github.com/datp1403/DogeFootball-Releases/releases/download/v1.0-rc.1/DogeFootball-v1.0-rc.1-arm32-release.apk) from [GitHub Releases](https://github.com/datp1403/DogeFootball-Releases/releases) on your computer, phone, or TV browser.
+1. **Download the ARM32 APK** — Grab [`DogeFootball-v1.0-arm32-release.apk`](https://github.com/datp1403/DogeFootball-Releases/releases/download/v1.0/DogeFootball-v1.0-arm32-release.apk) from [GitHub Releases](https://github.com/datp1403/DogeFootball-Releases/releases) on your computer, phone, or TV browser.
 2. **Transfer the APK to your Android TV** (if downloaded on PC/phone) — Copy it onto a FAT32/exFAT USB flash drive, or send it wirelessly using an app such as *Send Files to TV*.
 3. **Open the APK file** — Use any file manager on your TV (e.g., *FX File Explorer*, *X-plore*, or your TV's built-in file manager) and select the `.apk` file.
 4. **Allow installing from this source** — If Android TV prompts you, grant permission **only for that file manager / installer** to install unknown apps. *(Android 6.0 uses a toggle under **Settings → Security & restrictions**; turn it back off after installing if desired.)*
@@ -232,8 +232,9 @@ For USB, ADB sideload, and SHA-256 verification steps, see the full [**INSTALL.m
 
 ## Changelog
 
-### `v1.0-rc.1` (Pre-release — 2026-12-17)
+### `v1.0` (2026-12-17)
 
+- **Official Release:** Promoted the verified `v1.0` (`versionCode 25`) ARM32 Android TV build as the latest public release.
 - **100% Native Experience:** Removed WebView runtime and legacy web settings; streamlined Settings to native sources + Media3 quality control.
 - **UI & D-pad Polish:** Improved Focus handoff & ownership across tabs, added aligned Match Detail margins, fixed Home league card Back navigation (returns directly to Home instead of jumping to the Leagues tab), and balanced the default pitch kickoff circle artwork.
 - **Memory & Playback Hardening:** Reduced bitmap/decoder memory pressure on low-RAM Android 6.0 devices, enforced strict disk/memory image cache budgets, and improved TLS & offline LAN resilience.
