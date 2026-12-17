@@ -27,16 +27,7 @@
   &nbsp;
   <a href="#screenshots-gallery"><img src="https://img.shields.io/badge/%F0%9F%96%BC%20SCREENSHOTS-7%20Views-1F2937?style=for-the-badge" alt="Screenshots Gallery" /></a>
 </p>
-
-<br />
-
-<img src="assets/banner/tv_banner.png" alt="DogeFootball Android TV Banner" width="760" />
-
 </div>
-
-<br />
-
----
 
 ## Overview
 
