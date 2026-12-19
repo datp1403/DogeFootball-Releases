@@ -4,6 +4,17 @@ All user-facing release notes for **DogeFootball (Android TV)** are documented h
 
 ---
 
+## [`v1.2`](https://github.com/datp1403/DogeFootball-Releases/releases/tag/v1.2) - 2026-12-19
+
+Android TV ARM32, versionCode 27.
+
+- **Smoother UI & Transitions:** Eliminated full-screen offscreen alpha compositing during tab switches and Match Detail opens, lowering frame spikes and Graphics memory usage on Android TV devices (Sony BRAVIA 4K UR3 ADB measurements: mixed workload P95 `25 → 18 ms`, P99 `105 → 48 ms`, RenderThread P95 `13.80 → 4.29 ms`).
+- **Faster Match Detail Opening:** Removed redundant fallback background rasterization behind cached match banners while preserving full visual sharpness.
+- **Consistent D-pad Focus & In-Place Home Updates:** Home schedule refreshes now update rows in-place instead of rebuilding the screen — preventing unwanted focus bounces on Hero/cards, keeping focus on the clicked source option in Settings, and clamping rapid Left/Right holds cleanly inside horizontal rows.
+- **Full Hero Quality & Symmetry:** Preserved full `1760×504 ARGB_8888` Hero artwork with off-main compositing, smooth 300 ms crossfades, and symmetric Left/Right D-pad navigation.
+- **Memory & Compatibility:** Verified via a 20-minute realistic usage soak on Sony BRAVIA 4K UR3 (ADB, no unbounded memory/View/Activity leaks) and full Emulator API 23 (`15/15`) and API 36 (`15/15`) regressions. Physical TV remote validation remains pending.
+- **SHA-256:** `5a1347143072cd47014556d5fb7350f1cc9856d9ab778205464155ac92c8aae6` (`7,897,659 bytes`).
+
 ## [`v1.1`](https://github.com/datp1403/DogeFootball-Releases/releases/tag/v1.1) - 2026-12-17
 
 Android TV ARM32, versionCode 26.
