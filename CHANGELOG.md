@@ -15,7 +15,7 @@ Android TV ARM32, versionCode 28.
 - **Sharp Tournament Cards & Matching Fixes:** Eliminated cross-matching where foreign/lower-tier leagues showed Ligue 1, Bundesliga, La Liga, or Serie A artwork; added sharp `960×540` RGB cards with anti-aliased `ARGB_8888` decoding for **Coupe de France**, **Bundesliga 2**, **Thai League 1**, **Turkish Super League**, and **Netherlands Eredivisie**.
 - **Smoothness & Focus Stability:** Tuned Home vertical scroll easing, faster Detail → Home Back restoration, reliable Hero auto-rotation recovery after exiting Live Player, and fixed card #5+ Back focus restoration.
 - **API Compatibility:** Updated `gavang33.live` schedule loader to support the new `/api/v1/matches` schema.
-- **SHA-256:** `ac93ab9f1b61d9fbcfb91c036e7a4bebeeedf44f54f8dad95cac1c57e1263930` (`9,396,922 bytes`).
+- **SHA-256:** `a8b028c1d59f3300e69e3a245261860d9931983ee906573f80825f8134bb0d99` (`9,397,802 bytes`).
 
 ## [`v1.2`](https://github.com/datp1403/DogeFootball-Releases/releases/tag/v1.2) - 2026-12-19
 
