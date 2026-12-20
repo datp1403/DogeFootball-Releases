@@ -67,13 +67,13 @@ All screenshots below are captured directly from the running DogeFootball Androi
     </td>
     <td width="50%" align="center">
       <p><strong>Match Details</strong><br /><sub>Team badges, kickoff clock, stream selector &amp; related fixtures</sub></p>
-      <img src="assets/screenshots/05-detail.jpg" alt="DogeFootball Match Detail Screen" width="100%" />
+      <img src="assets/screenshots/05-detail-v2.jpg" alt="DogeFootball Match Detail Screen" width="100%" />
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
       <p><strong>Native Video Playback (Media3)</strong><br /><sub>TV remote controls for Play/Pause, Quality &amp; Back</sub></p>
-      <img src="assets/screenshots/06-player-v2.jpg" alt="DogeFootball Media3 Player" width="100%" />
+      <img src="assets/screenshots/06-player-v3.jpg" alt="DogeFootball Media3 Player" width="100%" />
     </td>
     <td width="50%" align="center">
       <p><strong>Settings</strong><br /><sub>Switch between 3 native data sources, customize HTTPS source URLs &amp; quality</sub></p>
