@@ -4,6 +4,19 @@ All user-facing release notes for **DogeFootball (Android TV)** are documented h
 
 ---
 
+## [`v1.3`](https://github.com/datp1403/DogeFootball-Releases/releases/tag/v1.3) - 2026-12-20
+
+Android TV ARM32, versionCode 28.
+
+- **Full-Bleed Hero & Synchronized Transitions:** Edge-to-edge Hero redesign with a scroll-safe floating `TopNavBar` (never clips focused row headers or cards on upward D-pad navigation), translucent-white utility buttons matching the app theme, and synchronized 300 ms Hero transitions across artwork, metadata, pills, CTA, and team crests.
+- **Live Score & Match Clock:** Shows live scores and match periods/minutes from both native sources across Hero Banner, Match Cards, Schedule rows, and a larger balanced scoreboard inside Match Details (keeping the 2-minute auto-refresh cadence).
+- **Custom Source URLs (Replaced JSON Feed):** Removed the legacy HTTPS JSON Feed mode and added in-app HTTPS URL editing (plus Reset to Default) for both default providers (`DogeFootball Native` and `Native Gà Vàng 24h`).
+- **Player Quick-Hide:** Press **Up (`DPAD_UP`)** during live Media3 playback to hide the bottom control bar immediately.
+- **Sharp Tournament Cards & Matching Fixes:** Eliminated cross-matching where foreign/lower-tier leagues showed Ligue 1, Bundesliga, La Liga, or Serie A artwork; added sharp `960×540` RGB cards with anti-aliased `ARGB_8888` decoding for **Coupe de France**, **Bundesliga 2**, **Thai League 1**, **Turkish Super League**, and **Netherlands Eredivisie**.
+- **Smoothness & Focus Stability:** Tuned Home vertical scroll easing, faster Detail → Home Back restoration, reliable Hero auto-rotation recovery after exiting Live Player, and fixed card #5+ Back focus restoration.
+- **API Compatibility:** Updated `gavang33.live` schedule loader to support the new `/api/v1/matches` schema.
+- **SHA-256:** `ac93ab9f1b61d9fbcfb91c036e7a4bebeeedf44f54f8dad95cac1c57e1263930` (`9,396,922 bytes`).
+
 ## [`v1.2`](https://github.com/datp1403/DogeFootball-Releases/releases/tag/v1.2) - 2026-12-19
 
 Android TV ARM32, versionCode 27.

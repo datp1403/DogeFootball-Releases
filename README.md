@@ -16,12 +16,12 @@
   <a href="https://github.com/datp1403/DogeFootball-Releases/releases"><img src="https://img.shields.io/badge/Platform-Android%20TV-16A34A?style=for-the-badge&logo=android&logoColor=white" alt="Android TV" /></a>
   <a href="#compatibility"><img src="https://img.shields.io/badge/Android-6.0%2B%20(API%2023)-1F2937?style=for-the-badge&logo=android&logoColor=22C55E" alt="Android 6.0+" /></a>
   <a href="#download-dogefootball"><img src="https://img.shields.io/badge/ABI-ARM32%20%2F%20armeabi--v7a-15803D?style=for-the-badge" alt="ARM32 / armeabi-v7a" /></a>
-  <a href="https://github.com/datp1403/DogeFootball-Releases/releases/tag/v1.2"><img src="https://img.shields.io/badge/Release-v1.2-16A34A?style=for-the-badge" alt="Release v1.2" /></a>
+  <a href="https://github.com/datp1403/DogeFootball-Releases/releases/tag/v1.3"><img src="https://img.shields.io/badge/Release-v1.3-16A34A?style=for-the-badge" alt="Release v1.3" /></a>
   <a href="https://github.com/datp1403/DogeFootball-Releases/releases"><img src="https://img.shields.io/github/v/release/datp1403/DogeFootball-Releases?style=for-the-badge&label=GitHub%20Releases&color=22C55E" alt="GitHub Releases" /></a>
 </p>
 
 <p>
-  <a href="https://github.com/datp1403/DogeFootball-Releases/releases/download/v1.2/DogeFootball-v1.2-arm32-release.apk"><img src="https://img.shields.io/badge/%E2%AC%87%20DOWNLOAD%20APK-v1.2%20(ARM32)-22C55E?style=for-the-badge" alt="Download DogeFootball APK" /></a>
+  <a href="https://github.com/datp1403/DogeFootball-Releases/releases/download/v1.3/DogeFootball-v1.3-arm32-release.apk"><img src="https://img.shields.io/badge/%E2%AC%87%20DOWNLOAD%20APK-v1.3%20(ARM32)-22C55E?style=for-the-badge" alt="Download DogeFootball APK" /></a>
   &nbsp;
   <a href="#installation-guide"><img src="https://img.shields.io/badge/%F0%9F%93%96%20INSTALL%20GUIDE-Android%20TV-1F2937?style=for-the-badge" alt="Installation Guide" /></a>
   &nbsp;
@@ -34,7 +34,7 @@
 **DogeFootball** is a lightweight, 100% native Android TV application designed around living-room **D-pad remote control** navigation, crisp **1080p** leanback visuals, and reliable **Media3 ExoPlayer** video playback. Engineered to run smoothly even on constrained **Android 6.0 (API 23)** ARM32 televisions with 1–1.5 GB RAM, it removes heavy WebView overhead in favor of a fast native UI.
 
 > [!NOTE]
-> **Release Status:** **`v1.2`** is the official Android TV ARM32 release. Verified on Emulator API 23 (`15/15`), Emulator API 36 (`15/15`), and Sony BRAVIA 4K UR3 via ADB (including a 20-minute realistic usage soak). Physical TV remote feel feedback is still welcome via [Issues](https://github.com/datp1403/DogeFootball-Releases/issues).
+> **Release Status:** **`v1.3`** is the official Android TV ARM32 release. Verified on Emulator API 23 (`19/19`), Emulator API 36 (`19/19`), unit tests (`480/480`), and Sony BRAVIA 4K UR3 via ADB (including live match playback & 20-minute realistic usage soak). Physical TV remote feel feedback is still welcome via [Issues](https://github.com/datp1403/DogeFootball-Releases/issues).
 
 ---
 
@@ -76,7 +76,7 @@ All screenshots below are captured directly from the running DogeFootball Androi
       <img src="assets/screenshots/06-player-v2.jpg" alt="DogeFootball Media3 Player" width="100%" />
     </td>
     <td width="50%" align="center">
-      <p><strong>Settings</strong><br /><sub>Switch between 4 native data sources &amp; preferred quality</sub></p>
+      <p><strong>Settings</strong><br /><sub>Switch between 3 native data sources, customize HTTPS source URLs &amp; quality</sub></p>
       <img src="assets/screenshots/07-settings.jpg" alt="DogeFootball Settings Screen" width="100%" />
     </td>
   </tr>
@@ -121,8 +121,8 @@ All screenshots below are captured directly from the running DogeFootball Androi
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h4>&#x1F4E1; Multiple Data Sources</h4>
-      <p>Choose right inside <strong>Settings</strong> between <strong>DogeFootball Native (gavangtv.icu)</strong>, <strong>Native Gà Vàng 24h</strong>, <strong>Custom HTTPS JSON Feed</strong>, or offline <strong>Demo Mode</strong>.</p>
+      <h4>&#x1F4E1; Configurable Data Sources</h4>
+      <p>Choose right inside <strong>Settings</strong> between <strong>DogeFootball Native (gavang33.live)</strong>, <strong>Native Gà Vàng 24h</strong>, or offline <strong>Demo Mode</strong>, and customize the HTTPS URL for either default provider directly from the TV UI.</p>
     </td>
   </tr>
 </table>
@@ -133,9 +133,9 @@ All screenshots below are captured directly from the running DogeFootball Androi
 
 <div align="center">
 
-### Latest Release: `v1.2`
+### Latest Release: `v1.3`
 
-<a href="https://github.com/datp1403/DogeFootball-Releases/releases/download/v1.2/DogeFootball-v1.2-arm32-release.apk"><img src="https://img.shields.io/badge/DOWNLOAD%20DOGEFOOTBALL-v1.2%20ARM32%20APK%20(7.53%20MiB)-16A34A?style=for-the-badge" alt="Download APK" /></a>
+<a href="https://github.com/datp1403/DogeFootball-Releases/releases/download/v1.3/DogeFootball-v1.3-arm32-release.apk"><img src="https://img.shields.io/badge/DOWNLOAD%20DOGEFOOTBALL-v1.3%20ARM32%20APK%20(8.96%20MiB)-16A34A?style=for-the-badge" alt="Download APK" /></a>
 &nbsp;&nbsp;
 <a href="https://github.com/datp1403/DogeFootball-Releases/releases"><img src="https://img.shields.io/badge/ALL%20RELEASES-GitHub%20Releases-1F2937?style=for-the-badge" alt="View All Releases" /></a>
 
@@ -149,10 +149,10 @@ All screenshots below are captured directly from the running DogeFootball Androi
 | **Platform** | Android TV |
 | **Minimum Android** | `6.0 / API 23` |
 | **Architecture** | `ARM32 / armeabi-v7a` |
-| **Distribution** | APK (`DogeFootball-v1.2-arm32-release.apk`) |
-| **Version** | `1.2` (`versionCode 27`) |
-| **File Size** | `7,897,659 bytes` (`~7.53 MiB`) |
-| **SHA-256** | [`5a1347143072cd47014556d5fb7350f1cc9856d9ab778205464155ac92c8aae6`](checksums/SHA256SUMS.txt) |
+| **Distribution** | APK (`DogeFootball-v1.3-arm32-release.apk`) |
+| **Version** | `1.3` (`versionCode 28`) |
+| **File Size** | `9,396,922 bytes` (`~8.96 MiB`) |
+| **SHA-256** | [`ac93ab9f1b61d9fbcfb91c036e7a4bebeeedf44f54f8dad95cac1c57e1263930`](checksums/SHA256SUMS.txt) |
 | **Signing Certificate (SHA-256)** | `630b8865a1b01a216675fea14bab9d3fe13d7a264b4a13832c1bc53bad0e0b29` |
 
 > [!TIP]
@@ -164,7 +164,7 @@ All screenshots below are captured directly from the running DogeFootball Androi
 
 Installing DogeFootball on an Android TV takes only a couple of minutes:
 
-1. **Download the ARM32 APK** — Grab [`DogeFootball-v1.2-arm32-release.apk`](https://github.com/datp1403/DogeFootball-Releases/releases/download/v1.2/DogeFootball-v1.2-arm32-release.apk) from [GitHub Releases](https://github.com/datp1403/DogeFootball-Releases/releases) on your computer, phone, or TV browser.
+1. **Download the ARM32 APK** — Grab [`DogeFootball-v1.3-arm32-release.apk`](https://github.com/datp1403/DogeFootball-Releases/releases/download/v1.3/DogeFootball-v1.3-arm32-release.apk) from [GitHub Releases](https://github.com/datp1403/DogeFootball-Releases/releases) on your computer, phone, or TV browser.
 2. **Transfer the APK to your Android TV** (if downloaded on PC/phone) — Copy it onto a FAT32/exFAT USB flash drive, or send it wirelessly using an app such as *Send Files to TV*.
 3. **Open the APK file** — Use any file manager on your TV (e.g., *FX File Explorer*, *X-plore*, or your TV's built-in file manager) and select the `.apk` file.
 4. **Allow installing from this source** — If Android TV prompts you, grant permission **only for that file manager / installer** to install unknown apps. *(Android 6.0 uses a toggle under **Settings → Security & restrictions**; turn it back off after installing if desired.)*
@@ -202,6 +202,15 @@ For USB, ADB sideload, and SHA-256 verification steps, see the full [**INSTALL.m
 ---
 
 ## Changelog
+
+### `v1.3` (2026-12-20)
+
+- **Full-Bleed Hero & Synchronized Transitions:** Redesigned Home with edge-to-edge Hero banners, floating safe `TopNavBar` (scroll-up never clips row headers or focused cards), translucent-white Search/Refresh/Settings buttons matching the app theme, and synchronized 300 ms Hero transitions across artwork, text, status pills, CTA, and team crests.
+- **Live Score & Match Clock:** Displays live scores and match periods/minutes from both native sources on Home, Live Matches cards, Schedule rows, Hero Banner, and a larger balanced scoreboard in Match Details (keeping the 2-minute auto-refresh cadence).
+- **Custom Source URLs & Cleaner Settings:** Removed the legacy HTTPS JSON Feed option and added in-app HTTPS URL customization (with one-click default reset) for both default native providers.
+- **Quick Hide Controls in Player:** Pressing **Up (`DPAD_UP`)** during live playback hides the Media3 control bar immediately.
+- **Expanded Sharp League Cards & Accuracy Fixes:** Tightened competition matching so foreign/lower-tier leagues never inherit Ligue 1/Bundesliga artwork; added sharp `960×540` RGB cards with anti-aliased `ARGB_8888` decoding for **Coupe de France**, **Bundesliga 2**, **Thai League 1**, **Turkish Super League**, and **Netherlands Eredivisie**.
+- **Smoother Navigation & Lifecycle:** Improved Home vertical scroll easing, Detail-to-Home Back speed, Hero auto-rotation recovery after exiting Live Player, and fixed Back focus return from card #5+.
 
 ### `v1.2` (2026-12-19)
 

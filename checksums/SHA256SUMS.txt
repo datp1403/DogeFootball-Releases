@@ -1,1 +1,1 @@
-5a1347143072cd47014556d5fb7350f1cc9856d9ab778205464155ac92c8aae6  DogeFootball-v1.2-arm32-release.apk
+ac93ab9f1b61d9fbcfb91c036e7a4bebeeedf44f54f8dad95cac1c57e1263930  DogeFootball-v1.3-arm32-release.apk
