@@ -135,7 +135,7 @@ All screenshots below are captured directly from the running DogeFootball Androi
 
 ### Latest Release: `v1.4`
 
-<a href="https://github.com/datp1403/DogeFootball-Releases/releases/download/v1.4/DogeFootball-v1.4-arm32-release.apk"><img src="https://img.shields.io/badge/DOWNLOAD%20DOGEFOOTBALL-v1.4%20ARM32%20APK%20(11.34%20MiB)-16A34A?style=for-the-badge" alt="Download APK" /></a>
+<a href="https://github.com/datp1403/DogeFootball-Releases/releases/download/v1.4/DogeFootball-v1.4-arm32-release.apk"><img src="https://img.shields.io/badge/DOWNLOAD%20DOGEFOOTBALL-v1.4%20ARM32%20APK%20(10.42%20MiB)-16A34A?style=for-the-badge" alt="Download APK" /></a>
 &nbsp;&nbsp;
 <a href="https://github.com/datp1403/DogeFootball-Releases/releases"><img src="https://img.shields.io/badge/ALL%20RELEASES-GitHub%20Releases-1F2937?style=for-the-badge" alt="View All Releases" /></a>
 
@@ -151,8 +151,8 @@ All screenshots below are captured directly from the running DogeFootball Androi
 | **Architecture** | `ARM32 / armeabi-v7a` |
 | **Distribution** | APK (`DogeFootball-v1.4-arm32-release.apk`) |
 | **Version** | `1.4` (`versionCode 29`) |
-| **File Size** | `11,885,723 bytes` (`~11.34 MiB`) |
-| **SHA-256** | [`7e60b3e454c213580c1712b07c765eaca5006896cfb343a92be0d593f4c3359e`](checksums/SHA256SUMS.txt) |
+| **File Size** | `10,921,490 bytes` (`~10.42 MiB`) |
+| **SHA-256** | [`1da042677bd470cab8afdbff1d419060266b2e03132994a13f18202d03e171f8`](checksums/SHA256SUMS.txt) |
 | **Signing Certificate (SHA-256)** | `630b8865a1b01a216675fea14bab9d3fe13d7a264b4a13832c1bc53bad0e0b29` |
 
 > [!TIP]
@@ -208,7 +208,7 @@ For USB, ADB sideload, and SHA-256 verification steps, see the full [**INSTALL.m
 - **Instant Detail → Home Back (`DetailOverlayHost`):** Preserves Home's `RenderNode` while skipping hidden Home draw calls when Match Details is open, removing hidden overdraw and slashing Back restoration spikes on Sony BRAVIA 4K UR3 (`uiMax 7.58 → 1.23 ms`, `drwMax 6.89 → 0.63 ms`, `P95 26 → 19 ms`, `P99 29 → 19 ms`).
 - **Live Schedule Refresh During Streaming:** Native Media3 Player now continues refreshing match schedules every `5 min` (`2.5×` normal `2 min` cadence) on an isolated metadata HTTP lane, cancels cleanly on exit, and hands fresh data directly back to Home (verified across `675 s` continuous LIVE playback with `0` underruns).
 - **Fade-Out Frosted-Glass `TopNavBar` & Smoothness Tuning:** Smooth bottom-feathered frosted-glass header with no divider line, paired with `BackdropRefreshPolicy` throttling/deduplication (`61%–75%` lower vertical `uiP95` and mixed workload jank `16.87% → 12.92%`).
-- **Sharp Brand Logo, Launcher Banner & App Icon:** Density-matched Lanczos-3 brand assets (`mdpi` → `xxxhdpi`) with GPU mipmap/bilinear filtering across the top bar, startup splash, Android TV launcher banner/icon, and a crisp `ARGB_8888` Settings banner (`672×378`).
+- **Sharp Brand Logo, Launcher Banner & App Icon:** Density-matched Lanczos-3 brand assets (`mdpi` → `xxxhdpi`) with GPU mipmap/bilinear filtering across the top bar, startup splash, official-spec Android TV launcher banner (`320×180` at `xhdpi`) and icon (`144×144` at `xhdpi`), and a crisp `ARGB_8888` Settings banner (`672×378`).
 - **Memory Leak Fixes & Lifecycle Hardening:** Fixed the `FrameLayout.mMatchParentChildren` Detail retention leak, tightened View/Drawable/Dialog/RecyclerPool cleanup, and verified via HPROF heap dumps (`MainActivity: 1`), 45-minute Sony soak, `502/502` unit tests, and `21/21` instrumentation suites on both API 23 and API 36.
 
 ### `v1.3` (2026-12-20)
