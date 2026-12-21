@@ -4,6 +4,17 @@ All user-facing release notes for **DogeFootball (Android TV)** are documented h
 
 ---
 
+## [`v1.4`](https://github.com/datp1403/DogeFootball-Releases/releases/tag/v1.4) - 2026-12-21
+
+Android TV ARM32, versionCode 29.
+
+- **Instant Detail → Home Back (`DetailOverlayHost`):** Keeps Home's `RenderNode` valid while skipping hidden Home draw calls when Match Details is open — zero hidden overdraw during Detail scrolling and dramatically faster Back restoration (Sony BRAVIA 4K UR3 ADB `S16`: `uiMax 7.58 → 1.23 ms`, `drwMax 6.89 → 0.63 ms`, `P95 26 → 19 ms`, `P99 29 → 19 ms`, `0.00%` Detail scroll jank).
+- **Live Schedule Refresh During Streaming (`LiveScheduleRefreshCoordinator`):** Keeps refreshing match schedules while watching LIVE in the native Media3 Player at a `2.5×` slower cadence (`5 min` vs. normal `2 min`) on an isolated metadata HTTP lane, cancels cleanly on exit, and seamlessly hands fresh schedule data back to Home (verified over `675 s` continuous LIVE HLS playback on Sony BRAVIA with `0` underruns).
+- **Fade-Out Frosted-Glass `TopNavBar` & Smoothness Tuning:** Replaced the solid black scrolled top bar and bottom divider line with a smooth bottom-feathered frosted-glass drawable (`TopBarBackdropBlurDrawable`), paired with `BackdropRefreshPolicy` throttling and deduplication (slashed Home/LIVE/LEAGUES vertical `uiP95` by `61%–75%` and mixed workload jank `16.87% → 12.92%`).
+- **Sharp Brand Logo, Launcher Banner & App Icon:** Generated density-matched Lanczos-3 brand assets (`mdpi` → `xxxhdpi`) for the top bar logo (`doge_logo_nav`), startup splash (`doge_logo`), Android TV launcher banner (`tv_banner`), and app icon (`tv_icon`), enabled GPU mipmap/bilinear filtering, and switched the Settings card banner to `ARGB_8888` (`672×378`) to eliminate aliasing and `RGB_565` banding.
+- **Memory Leak Fixes & Lifecycle Hardening:** Resolved the confirmed `FrameLayout.mMatchParentChildren` Detail retention leak (`detailHost` switched to `LinearLayout`), tightened View/Drawable/Dialog/RecyclerPool cleanup, and removed dead `DeferredViewBatch` code. Verified with HPROF heap dumps (`MainActivity: 1`), 45-minute Sony soak, `502/502` unit tests, and `21/21` instrumentation suites on both Emulator API 23 and API 36.
+- **SHA-256:** `7e60b3e454c213580c1712b07c765eaca5006896cfb343a92be0d593f4c3359e` (`11,885,723 bytes`).
+
 ## [`v1.3`](https://github.com/datp1403/DogeFootball-Releases/releases/tag/v1.3) - 2026-12-20
 
 Android TV ARM32, versionCode 28.
