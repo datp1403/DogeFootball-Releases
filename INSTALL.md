@@ -1,81 +1,70 @@
-# DogeFootball — Android TV Installation Guide
+# Hướng dẫn cài đặt & kích hoạt DogeFootball (Android TV)
 
-This guide walks you through installing **DogeFootball** (`vn.dogefootball.tv`) on your Android TV or Google TV device.
+Hướng dẫn này giúp bạn cài đặt **DogeFootball** (`vn.dogefootball.tv`) phiên bản chính thức **`v1.5`** lên Android TV hoặc Google TV.
 
----
-
-## Requirements
-
-- **Device:** Android TV / Google TV / Android TV Box
-- **OS Version:** Android **6.0 (API 23)** or higher
-- **CPU / ABI:** ARM32 (`armeabi-v7a`) or ARM64 with 32-bit compatibility
-- **Free Storage:** At least **150–200 MB** free space recommended for extraction and artwork cache
+> **Lưu ý:** Toàn bộ các bản APK cũ trước `v1.5` chưa có cơ chế ghép nối thiết bị đã bị gỡ bỏ. Vui lòng chỉ cài bản chính thức mới nhất từ [GitHub Releases](https://github.com/datp1403/DogeFootball-Releases/releases).
 
 ---
 
-## Method 1: Install via USB Flash Drive (Easiest)
+## Yêu cầu thiết bị
 
-1. On your computer, download **`DogeFootball-v1.4-arm32-release.apk`** from [GitHub Releases](https://github.com/datp1403/DogeFootball-Releases/releases).
-2. *(Optional but recommended)* Verify the file's SHA-256 checksum matches [`checksums/SHA256SUMS.txt`](checksums/SHA256SUMS.txt):
+- **Thiết bị:** Android TV / Google TV / Android TV Box
+- **Hệ điều hành:** Android **6.0 (API 23)** trở lên
+- **Kiến trúc CPU:** ARM32 (`armeabi-v7a`) hoặc ARM64 có tương thích 32-bit
+- **Bộ nhớ trống:** Khuyến nghị tối thiểu **150–200 MB**
+
+---
+
+## Cách 1: Cài đặt qua USB (dễ nhất)
+
+1. Tải tệp **`DogeFootball-v1.5-arm32-release.apk`** từ [GitHub Releases](https://github.com/datp1403/DogeFootball-Releases/releases).
+2. *(Khuyến nghị)* Kiểm tra mã SHA-256 khớp với [`checksums/SHA256SUMS.txt`](checksums/SHA256SUMS.txt):
    ```powershell
    # Windows PowerShell
-   Get-FileHash .\DogeFootball-v1.4-arm32-release.apk -Algorithm SHA256
+   Get-FileHash .\DogeFootball-v1.5-arm32-release.apk -Algorithm SHA256
    ```
    ```bash
    # macOS / Linux
    sha256sum -c checksums/SHA256SUMS.txt
    ```
-3. Copy the `.apk` file to a USB flash drive and plug it into your Android TV.
-4. Open a file manager app on your TV (for example **FX File Explorer** or **X-plore** from the Play Store) and select the `.apk` file on your USB drive.
-5. When Android asks for permission to install apps from that file manager:
-   - **Android 8.0+ / Google TV:** Allow **only for that specific file manager app** when prompted.
-   - **Android 6.0 / 7.0:** Enable unknown sources temporarily in **Settings → Security & restrictions**, install DogeFootball, and you can turn the setting back off afterward.
-6. Select **Install**, then **Open** once finished.
+   Giá trị chuẩn: `19d639e620dc1988f05f7f32ffe086b0aeeb7b891faf09ecc8338d8cb42ca93e`
+3. Chép tệp `.apk` vào USB (FAT32/exFAT) và cắm vào Android TV.
+4. Mở trình quản lý tệp trên TV (*FX File Explorer*, *X-plore*, ...), chọn tệp APK.
+5. Nếu Android TV yêu cầu quyền cài ứng dụng không rõ nguồn, bật quyền cho trình quản lý tệp rồi nhấn **Cài đặt**.
+6. Mở **DogeFootball** từ danh sách ứng dụng trên TV.
 
 ---
 
-## Method 2: Wireless Transfer from Phone or PC
-
-1. Install **Send Files to TV** on both your phone/PC and your Android TV (from Google Play).
-2. Download the APK on your phone/PC from [GitHub Releases](https://github.com/datp1403/DogeFootball-Releases/releases).
-3. Open **Send Files to TV** → **Receive** on your TV, and **Send** the `.apk` file from your phone/PC.
-4. Open your TV's file manager, navigate to the `Downloads` folder, select the `.apk`, and press **Install**.
-
----
-
-## Method 3: Install via ADB (Advanced Users)
-
-If **Developer Options → USB / Network Debugging** is enabled on your TV:
+## Cách 2: Cài đặt qua ADB (dành cho người dùng nâng cao)
 
 ```bash
-adb connect <TV_IP_ADDRESS>:5555
-adb install -r DogeFootball-v1.4-arm32-release.apk
+adb connect <IP_CUA_TV>:5555
+adb install -r DogeFootball-v1.5-arm32-release.apk
 ```
 
 ---
 
-## Verifying Your Installed Signature
+## Kích hoạt thiết bị lần đầu (bắt buộc từ `v1.5`)
 
-If you ever want to confirm an update matches the official signing key:
-
-```bash
-apksigner verify --print-certs DogeFootball-v1.4-arm32-release.apk
-```
-
-Expected certificate SHA-256 digest:
-
-```text
-630b8865a1b01a216675fea14bab9d3fe13d7a264b4a13832c1bc53bad0e0b29
-```
+1. Khi mở DogeFootball lần đầu, TV sẽ hiển thị một mã ghép nối dạng **`DF-XXXXXX`** (có hiệu lực **24 giờ**).
+2. Gửi mã này cho Admin qua Telegram: **@skibidigodz**.
+3. Sau khi Admin duyệt, nhấn **Kiểm tra trạng thái** trên TV để bắt đầu sử dụng.
+4. Giấy phép được lưu an toàn trong Android Keystore của TV và hỗ trợ xem offline tối đa **6 giờ**.
 
 ---
 
-## Common Issues & Fixes
+## Cập nhật phiên bản mới
 
-| Issue | Likely Cause | How to Fix |
-|---|---|---|
-| **App not installed** | Corrupted APK download or Android < 6.0 | Re-download APK and verify SHA-256 against [`checksums/SHA256SUMS.txt`](checksums/SHA256SUMS.txt). |
-| **App not installed (conflict)** | Different test/debug signature already installed | Uninstall the older `vn.dogefootball.tv` build first, then install this APK. |
-| **Package parsing error** | File truncated during USB copy or unsupported OS version | Safely eject USB drive before unplugging; confirm Android 6.0+ (API 23+). |
-| **Insufficient storage** | Low internal flash memory on older TVs | Free at least 200 MB in TV **Storage** settings and retry. |
-| **Schedules fail to load** | TV clock wrong or network blocked | Check Wi-Fi/Ethernet and confirm your TV date/time is set automatically. |
+- Từ **`v1.5`**, ứng dụng tự kiểm tra bản phát hành mới mỗi **24 giờ**.
+- Khi có bản cập nhật, popup sẽ hiện thông tin phiên bản, dung lượng và nội dung thay đổi — **không bao giờ tự tải ngầm**.
+- Nhấn **Cập nhật** để tải APK qua HTTPS, ứng dụng tự xác minh SHA-256 & chữ ký số rồi mở trình cài đặt chuẩn của Android.
+- *(Trên Android TV 8.0+, lần đầu có thể cần bật quyền "Cài ứng dụng không rõ nguồn" cho DogeFootball trong Cài đặt TV.)*
+- Cập nhật cùng khóa phát hành sẽ giữ nguyên toàn bộ cài đặt, đội yêu thích và giấy phép kích hoạt.
+
+---
+
+## Khắc phục sự cố thường gặp
+
+- **"Ứng dụng chưa được cài đặt":** Kiểm tra bộ nhớ trống tối thiểu 200 MB, kiểm tra lại SHA-256 của tệp APK và đảm bảo TV chạy Android 6.0+.
+- **Xung đột chữ ký:** Nếu trên TV đang cài bản thử nghiệm cũ khác chữ ký, hãy gỡ bản cũ trước rồi cài bản chính thức `v1.5`.
+- **Không tải được lịch hoặc không kết nối được máy chủ kích hoạt:** Kiểm tra kết nối mạng và **ngày/giờ hệ thống** trên TV (sai năm/ngày sẽ gây lỗi chứng chỉ HTTPS).
