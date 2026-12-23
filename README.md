@@ -148,8 +148,8 @@ Tất cả ảnh bên dưới đều chụp trực tiếp từ ứng dụng Doge
 | **Kiến trúc CPU** | `ARM32 / armeabi-v7a` |
 | **Tệp APK** | `DogeFootball-v1.5-arm32-release.apk` |
 | **Phiên bản** | `1.5` (`versionCode 30`) |
-| **Dung lượng** | `11,019,647 bytes` (`~10,51 MiB`) |
-| **SHA-256** | [`707bb053b7a55c3c00858317ff49e394c9411e25f9fa6b5b2416f6af99f574c8`](checksums/SHA256SUMS.txt) |
+| **Dung lượng** | `11,019,840 bytes` (`~10,51 MiB`) |
+| **SHA-256** | [`a82e88804b0e76da7ae56e3fa3542fef49b16c7bdccafe2aefe7ce09961dda1c`](checksums/SHA256SUMS.txt) |
 | **Chứng chỉ ký (SHA-256)** | `630b8865a1b01a216675fea14bab9d3fe13d7a264b4a13832c1bc53bad0e0b29` (`v1 + v2`) |
 
 > [!TIP]

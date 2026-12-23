@@ -27,7 +27,7 @@ Hướng dẫn này giúp bạn cài đặt **DogeFootball** (`vn.dogefootball.t
    # macOS / Linux
    sha256sum -c checksums/SHA256SUMS.txt
    ```
-   Giá trị chuẩn: `707bb053b7a55c3c00858317ff49e394c9411e25f9fa6b5b2416f6af99f574c8`
+   Giá trị chuẩn: `a82e88804b0e76da7ae56e3fa3542fef49b16c7bdccafe2aefe7ce09961dda1c`
 3. Chép tệp `.apk` vào USB (FAT32/exFAT) và cắm vào Android TV.
 4. Mở trình quản lý tệp trên TV (*FX File Explorer*, *X-plore*, ...), chọn tệp APK.
 5. Nếu Android TV yêu cầu quyền cài ứng dụng không rõ nguồn, bật quyền cho trình quản lý tệp rồi nhấn **Cài đặt**.
