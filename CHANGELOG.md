@@ -6,6 +6,15 @@ Tất cả các thay đổi hướng tới người dùng của **DogeFootball (
 
 ---
 
+### [`v1.6`](https://github.com/datp1403/DogeFootball-Releases/releases/tag/v1.6) — 2026-12-25
+
+Android TV ARM32 · `versionCode 31`
+
+- **Popup thông báo từ Admin:** Hiển thị thông báo native ngay trên TV khi mở ứng dụng, hỗ trợ phân loại mức độ (**Thông tin / Bảo trì / Quan trọng**), chế độ hiện **1 lần** hoặc **mỗi lần mở app**, gửi đồng loạt toàn bộ TV hoặc chọn từng thiết bị cụ thể, có hạn tự động ẩn và hỗ trợ cuộn D-pad với nội dung dài.
+- **Cập nhật khung thông tin trong Cài đặt:** Hiển thị trực tiếp **Thông báo gần nhất từ Admin** (kèm nhãn mức độ và thời điểm cập nhật) ở phía trên và **Thông tin liên hệ Admin** (`Telegram: @skibidigodz`) ở phía dưới.
+- **Hiển thị ID thiết bị khi hết hạn / thu hồi:** Popup **Giấy phép hết hạn** và **Thiết bị đã bị thu hồi** nay hiển thị đầy đủ **ID thiết bị** rõ nét để người dùng gửi cho Admin gia hạn hoặc kích hoạt lại nhanh chóng.
+- **Kiểm tra cập nhật nhanh hơn:** Giảm chu kỳ kiểm tra bản cập nhật mới từ `24 giờ` xuống còn **`4 giờ`** (vẫn chỉ kiểm tra khi mở app, không polling nền, không tự tải ngầm).
+
 ### [`v1.5`](https://github.com/datp1403/DogeFootball-Releases/releases/tag/v1.5) — 2026-12-23
 
 Android TV ARM32 · `versionCode 30`

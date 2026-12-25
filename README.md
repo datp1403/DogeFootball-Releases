@@ -16,12 +16,12 @@
   <a href="https://github.com/datp1403/DogeFootball-Releases/releases"><img src="https://img.shields.io/badge/N%E1%BB%81n%20t%E1%BA%A3ng-Android%20TV-16A34A?style=for-the-badge&logo=android&logoColor=white" alt="Android TV" /></a>
   <a href="#t%C6%B0%C6%A1ng-th%C3%ADch"><img src="https://img.shields.io/badge/Android-6.0%2B%20(API%2023)-1F2937?style=for-the-badge&logo=android&logoColor=22C55E" alt="Android 6.0+" /></a>
   <a href="#t%E1%BA%A3i-xu%E1%BB%91ng-dogefootball"><img src="https://img.shields.io/badge/ABI-ARM32%20%2F%20armeabi--v7a-15803D?style=for-the-badge" alt="ARM32 / armeabi-v7a" /></a>
-  <a href="https://github.com/datp1403/DogeFootball-Releases/releases/tag/v1.5"><img src="https://img.shields.io/badge/B%E1%BA%A3n%20m%E1%BB%9Bi-v1.5-16A34A?style=for-the-badge" alt="Bản v1.5" /></a>
+  <a href="https://github.com/datp1403/DogeFootball-Releases/releases/tag/v1.6"><img src="https://img.shields.io/badge/B%E1%BA%A3n%20m%E1%BB%9Bi-v1.6-16A34A?style=for-the-badge" alt="Bản v1.6" /></a>
   <a href="https://github.com/datp1403/DogeFootball-Releases/releases"><img src="https://img.shields.io/github/v/release/datp1403/DogeFootball-Releases?style=for-the-badge&label=GitHub%20Releases&color=22C55E" alt="GitHub Releases" /></a>
 </p>
 
 <p>
-  <a href="https://github.com/datp1403/DogeFootball-Releases/releases/download/v1.5/DogeFootball-v1.5-arm32-release.apk"><img src="https://img.shields.io/badge/%E2%AC%87%20T%E1%BA%A2I%20APK-v1.5%20(ARM32)-22C55E?style=for-the-badge" alt="Tải DogeFootball APK" /></a>
+  <a href="https://github.com/datp1403/DogeFootball-Releases/releases/download/v1.6/DogeFootball-v1.6-arm32-release.apk"><img src="https://img.shields.io/badge/%E2%AC%87%20T%E1%BA%A2I%20APK-v1.6%20(ARM32)-22C55E?style=for-the-badge" alt="Tải DogeFootball APK" /></a>
   &nbsp;
   <a href="#h%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-c%C3%A0i-%C4%91%E1%BA%B7t--k%C3%ADch-ho%E1%BA%A1t"><img src="https://img.shields.io/badge/%F0%9F%93%96%20H%C6%AF%E1%BB%9ANG%20D%E1%BA%AAN-C%C3%A0i%20%26%20Gh%C3%A9p%20n%E1%BB%91i-1F2937?style=for-the-badge" alt="Hướng dẫn cài đặt" /></a>
   &nbsp;
@@ -37,7 +37,7 @@
 > **Chính sách phiên bản & ghép nối thiết bị:** Từ phiên bản **`v1.5`**, DogeFootball **bắt buộc ghép nối và kích hoạt theo từng thiết bị TV**. Toàn bộ các bản APK cũ trước `v1.5` (chưa có cơ chế ghép nối) **đã bị gỡ bỏ khỏi GitHub Releases và không được phép cài đặt / sử dụng**.
 
 > [!NOTE]
-> **Trạng thái phát hành:** **`v1.5`** (`versionCode 30`) là bản phát hành chính thức duy nhất dành cho Android TV ARM32. Phản hồi trải nghiệm vui lòng gửi tại [Issues](https://github.com/datp1403/DogeFootball-Releases/issues).
+> **Trạng thái phát hành:** **`v1.6`** (`versionCode 31`) là bản phát hành chính thức mới nhất dành cho Android TV ARM32. Phản hồi trải nghiệm vui lòng gửi tại [Issues](https://github.com/datp1403/DogeFootball-Releases/issues).
 
 ---
 
@@ -109,7 +109,7 @@ Tất cả ảnh bên dưới đều chụp trực tiếp từ ứng dụng Doge
     </td>
     <td width="50%" valign="top">
       <h4>&#x2B06;&#xFE0F; Cập nhật APK an toàn trong app</h4>
-      <p>Kiểm tra bản mới mỗi 24 giờ, <strong>chỉ tải khi bạn xác nhận</strong>, kiểm tra dung lượng, <code>SHA-256</code>, <code>ABI</code>, <code>versionCode</code> và chữ ký số trước khi mở trình cài đặt Android.</p>
+      <p>Kiểm tra bản mới mỗi 4 giờ, <strong>chỉ tải khi bạn xác nhận</strong>, kiểm tra dung lượng, <code>SHA-256</code>, <code>ABI</code>, <code>versionCode</code> và chữ ký số trước khi mở trình cài đặt Android.</p>
     </td>
   </tr>
   <tr>
@@ -130,9 +130,9 @@ Tất cả ảnh bên dưới đều chụp trực tiếp từ ứng dụng Doge
 
 <div align="center">
 
-### Phiên bản chính thức mới nhất: `v1.5`
+### Phiên bản chính thức mới nhất: `v1.6`
 
-<a href="https://github.com/datp1403/DogeFootball-Releases/releases/download/v1.5/DogeFootball-v1.5-arm32-release.apk"><img src="https://img.shields.io/badge/T%E1%BA%A2I%20DOGEFOOTBALL-v1.5%20ARM32%20APK%20(10%2C51%20MiB)-16A34A?style=for-the-badge" alt="Tải APK" /></a>
+<a href="https://github.com/datp1403/DogeFootball-Releases/releases/download/v1.6/DogeFootball-v1.6-arm32-release.apk"><img src="https://img.shields.io/badge/T%E1%BA%A2I%20DOGEFOOTBALL-v1.6%20ARM32%20APK%20(10%2C52%20MiB)-16A34A?style=for-the-badge" alt="Tải APK" /></a>
 &nbsp;&nbsp;
 <a href="https://github.com/datp1403/DogeFootball-Releases/releases"><img src="https://img.shields.io/badge/XEM%20PH%C3%81T%20H%C3%80NH-GitHub%20Releases-1F2937?style=for-the-badge" alt="GitHub Releases" /></a>
 
@@ -146,10 +146,10 @@ Tất cả ảnh bên dưới đều chụp trực tiếp từ ứng dụng Doge
 | **Nền tảng** | Android TV |
 | **Android tối thiểu** | `6.0 / API 23` |
 | **Kiến trúc CPU** | `ARM32 / armeabi-v7a` |
-| **Tệp APK** | `DogeFootball-v1.5-arm32-release.apk` |
-| **Phiên bản** | `1.5` (`versionCode 30`) |
-| **Dung lượng** | `11,019,840 bytes` (`~10,51 MiB`) |
-| **SHA-256** | [`a82e88804b0e76da7ae56e3fa3542fef49b16c7bdccafe2aefe7ce09961dda1c`](checksums/SHA256SUMS.txt) |
+| **Tệp APK** | `DogeFootball-v1.6-arm32-release.apk` |
+| **Phiên bản** | `1.6` (`versionCode 31`) |
+| **Dung lượng** | `11,027,213 bytes` (`~10,52 MiB`) |
+| **SHA-256** | [`7a00f9cc25042baee1084597434ef6937c400e240a489267d8a762d3d582dd31`](checksums/SHA256SUMS.txt) |
 | **Chứng chỉ ký (SHA-256)** | `630b8865a1b01a216675fea14bab9d3fe13d7a264b4a13832c1bc53bad0e0b29` (`v1 + v2`) |
 
 > [!TIP]
@@ -159,7 +159,7 @@ Tất cả ảnh bên dưới đều chụp trực tiếp từ ứng dụng Doge
 
 ## Hướng dẫn cài đặt & kích hoạt
 
-1. **Tải tệp APK chính thức** — Tải [`DogeFootball-v1.5-arm32-release.apk`](https://github.com/datp1403/DogeFootball-Releases/releases/download/v1.5/DogeFootball-v1.5-arm32-release.apk) từ trang [GitHub Releases](https://github.com/datp1403/DogeFootball-Releases/releases).
+1. **Tải tệp APK chính thức** — Tải [`DogeFootball-v1.6-arm32-release.apk`](https://github.com/datp1403/DogeFootball-Releases/releases/download/v1.6/DogeFootball-v1.6-arm32-release.apk) từ trang [GitHub Releases](https://github.com/datp1403/DogeFootball-Releases/releases).
 2. **Chép APK lên TV** — Dùng USB (FAT32/exFAT) hoặc ứng dụng truyền tệp như *Send Files to TV*.
 3. **Mở tệp APK trên TV** — Dùng trình quản lý tệp (*FX File Explorer*, *X-plore*, ...) và chọn tệp APK.
 4. **Cho phép cài từ nguồn này** — Khi Android TV hỏi quyền, chỉ bật cho trình quản lý tệp (hoặc trình cài đặt) đang dùng rồi nhấn **Cài đặt**.
@@ -184,6 +184,15 @@ Xem hướng dẫn chi tiết (USB, ADB, kiểm tra SHA-256) tại [**INSTALL.md
 ## Lịch sử thay đổi
 
 Xem chi tiết tại [**CHANGELOG.md**](CHANGELOG.md).
+
+### [`v1.6`](https://github.com/datp1403/DogeFootball-Releases/releases/tag/v1.6) — 2026-12-25
+
+Android TV ARM32 · `versionCode 31`
+
+- **Popup thông báo từ Admin:** Hiển thị thông báo native ngay trên TV khi mở ứng dụng, hỗ trợ phân loại mức độ (**Thông tin / Bảo trì / Quan trọng**), chế độ hiện **1 lần** hoặc **mỗi lần mở app**, gửi đồng loạt toàn bộ TV hoặc chọn từng thiết bị cụ thể, có hạn tự động ẩn và hỗ trợ cuộn D-pad với nội dung dài.
+- **Cập nhật khung thông tin trong Cài đặt:** Hiển thị trực tiếp **Thông báo gần nhất từ Admin** (kèm nhãn mức độ và thời điểm cập nhật) ở phía trên và **Thông tin liên hệ Admin** (`Telegram: @skibidigodz`) ở phía dưới.
+- **Hiển thị ID thiết bị khi hết hạn / thu hồi:** Popup **Giấy phép hết hạn** và **Thiết bị đã bị thu hồi** nay hiển thị đầy đủ **ID thiết bị** rõ nét để người dùng gửi cho Admin gia hạn hoặc kích hoạt lại nhanh chóng.
+- **Kiểm tra cập nhật nhanh hơn:** Giảm chu kỳ kiểm tra bản cập nhật mới từ `24 giờ` xuống còn **`4 giờ`** (vẫn chỉ kiểm tra khi mở app, không polling nền, không tự tải ngầm).
 
 ### [`v1.5`](https://github.com/datp1403/DogeFootball-Releases/releases/tag/v1.5) — 2026-12-23
 
